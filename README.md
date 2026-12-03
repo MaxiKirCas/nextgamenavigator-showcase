@@ -49,6 +49,7 @@ Next.js 16 · PostgreSQL · Python · nginx · Cloudflare · llama.cpp · Claude
 | --- | --- |
 | Editorial engine | 184 automated tests · verified quotes for every fact · review tied to the exact text |
 | [TemporadasLifeSteal](https://github.com/MaxiKirCas/TemporadasLifeSteal-releases) | My own Paper plugin: 157 automated tests, a single .jar for 6 game versions (Java 21 and 25) |
+| [Corazones (Hearts) pack](https://github.com/MaxiKirCas/nextgame-hearts-lifesteal) | Lifesteal server pack for Paper 26.2: a Windows installer that pins every download by SHA-256 and stops on a mismatch, plus a checker that verifies the install |
 | Guides | 4 technical guides tested in the lab (security, file hash checks, server setup) |
 | Store | FiveM MLO interiors for sale and a free Christmas map |
 
